@@ -1,20 +1,20 @@
 {
-  "name": "foundry_local_sdk",
-  "package": "foundry-local-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة foundry_local_sdk — مكتبة foundry_local_sdk للغة APL للغة APL",
-  "description": "مكتبة foundry_local_sdk للغة APL. كلمات عربية للغة APL تلف حزمة foundry_local_sdk.",
-  "entry": "foundry_local_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "foundry-local-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "foundry_local_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-foundry_local_sdk"
+ "name": "foundry_local_sdk",
+ "package": "foundry-local-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة foundry_local_sdk للغة APL",
+ "description": "مكتبة foundry_local_sdk للغة APL. كلمات عربية للغة APL تلف حزمة foundry_local_sdk.",
+ "entry": "foundry_local_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "foundry-local-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "foundry_local_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-foundry_local_sdk"
 }
